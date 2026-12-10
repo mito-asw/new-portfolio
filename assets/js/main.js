@@ -67,7 +67,7 @@
         function startClocks(selector = ".clock") {
             function updateClock() {
                 const now = new Date();
-                const timeString = now.toLocaleTimeString("en-GB");
+                const timeString = now.toLocaleTimeString("en-GB", { timeZone: "Asia/Kolkata" });
                 document.querySelectorAll(selector).forEach((el) => {
                     el.textContent = timeString;
                 });
