@@ -75,3 +75,6 @@ body.wv-lock { overflow: hidden; }
   .wg-modal .wv-item span { font-size: 13px; }
   .wg-modal .wv-item small { display: none; }
 }
+
+/* Single-video popup (Graffiti Glide) */
+.wv-dialog.single { grid-template-columns: minmax(0, 1fr); width: min(1000px, 100%); }

@@ -235,7 +235,11 @@
                                     <!-- Clone 1 -->
                                     <div>
                                         <div class="image effectFade fadeZoom">
-                                            <img src="assets/images/section/work-1.jpg" alt="Image">
+                                            <img src="assets/images/section/work-graffiti.jpg" alt="Graffiti Glide, a 2D endless runner made in Unity">
+                                            <button type="button" class="work-video-btn" data-video-modal="gg-modal" aria-haspopup="dialog" aria-controls="gg-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                WATCH GAMEPLAY
+                                            </button>
                                         </div>
                                     </div>
                                     <div>
@@ -259,7 +263,11 @@
                                     <!-- Clone 2 -->
                                     <div>
                                         <div class="image">
-                                            <img src="assets/images/section/work-1.jpg" alt="Image">
+                                            <img src="assets/images/section/work-graffiti.jpg" alt="Graffiti Glide, a 2D endless runner made in Unity">
+                                            <button type="button" class="work-video-btn" data-video-modal="gg-modal" aria-haspopup="dialog" aria-controls="gg-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                WATCH GAMEPLAY
+                                            </button>
                                         </div>
                                     </div>
                                     <div>
@@ -1235,6 +1243,23 @@
         </div>
     </div>
     <!-- /Ad Campaigns graphics gallery -->
+    <!-- Graffiti Glide video popup -->
+    <div class="wv-modal single-video" id="gg-modal" role="dialog" aria-modal="true" aria-labelledby="gg-title" aria-hidden="true">
+        <div class="wv-backdrop"></div>
+        <div class="wv-dialog single">
+            <div class="wv-head">
+                <div>
+                    <h3 id="gg-title">Graffiti Glide</h3>
+                    <p>2D endless runner · Unity · C# · Final-year project</p>
+                </div>
+                <button type="button" class="wv-close" aria-label="Close video">&times;</button>
+            </div>
+            <div class="wv-player">
+                <video controls playsinline preload="none" poster="assets/images/video/graffiti-glide-poster.jpg" data-src="assets/images/video/graffiti-glide.mp4"></video>
+            </div>
+        </div>
+    </div>
+    <!-- /Graffiti Glide video popup -->
     <!-- Javascript -->
     <script src="assets/js/jquery.min.js"></script>
 
