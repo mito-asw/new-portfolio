@@ -47,3 +47,58 @@
     if (e.key === "Escape" && modal.classList.contains("open")) close();
   });
 })();
+
+/* Selected Works: Ad Campaigns graphics gallery */
+(function () {
+  var modal = document.getElementById("wg-modal");
+  if (!modal) return;
+  var img = modal.querySelector(".wg-stage img");
+  var count = modal.querySelector(".wg-count");
+  var items = Array.prototype.slice.call(modal.querySelectorAll(".wv-item"));
+  var idx = 0, lastFocus = null;
+
+  function show(i) {
+    idx = (i + items.length) % items.length;
+    var b = items[idx];
+    img.src = b.dataset.src;
+    img.alt = b.dataset.alt || "";
+    count.textContent = (idx + 1) + " / " + items.length;
+    items.forEach(function (x, j) { x.setAttribute("aria-current", j === idx ? "true" : "false"); });
+  }
+  function pauseSlider(pause) {
+    if (window.jQuery && jQuery.fn.slick) {
+      try { jQuery(".slick-for").slick(pause ? "slickPause" : "slickPlay"); } catch (e) {}
+    }
+  }
+  function open() {
+    lastFocus = document.activeElement;
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("wv-lock");
+    pauseSlider(true);
+    show(0);
+    modal.querySelector(".wv-close").focus();
+  }
+  function close() {
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("wv-lock");
+    pauseSlider(false);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.addEventListener("click", function (e) {
+    if (e.target.closest(".js-open-graphics")) { e.preventDefault(); e.stopPropagation(); open(); }
+  }, true);
+  modal.querySelector(".wv-close").addEventListener("click", close);
+  modal.querySelector(".wv-backdrop").addEventListener("click", close);
+  modal.querySelector(".wg-prev").addEventListener("click", function () { show(idx - 1); });
+  modal.querySelector(".wg-next").addEventListener("click", function () { show(idx + 1); });
+  items.forEach(function (b, j) { b.addEventListener("click", function () { show(j); }); });
+  document.addEventListener("keydown", function (e) {
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") close();
+    else if (e.key === "ArrowLeft") show(idx - 1);
+    else if (e.key === "ArrowRight") show(idx + 1);
+  });
+})();
