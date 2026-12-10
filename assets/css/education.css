@@ -31,3 +31,4 @@
 }
 .edu-next { margin-bottom: 24px; border-color: rgba(255,255,255,.28); }
 .edu-next .edu-text { max-width: 860px; }
+.experience-list .exp_name .exp_note { display: block; margin-top: 4px; font-size: 14px; line-height: 1.4; color: rgba(255,255,255,.55); }
