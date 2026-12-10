@@ -1,0 +1,80 @@
+/* Selected Works: VR Showcases video popup */
+.section-selected-work .slick-for .image { position: relative; }
+.work-video-btn {
+  position: absolute; left: 24px; top: 24px; z-index: 6;
+  display: inline-flex; align-items: center; gap: 12px;
+  padding: 12px 20px 12px 12px; border: 1px solid rgba(255,255,255,.4); border-radius: 999px;
+  background: rgba(0,0,0,.6); color: #fff; font-size: 14px; font-weight: 500; letter-spacing: .02em;
+  backdrop-filter: blur(6px); cursor: pointer; transition: background .2s, border-color .2s;
+}
+.work-video-btn:hover, .work-video-btn:focus-visible { background: rgba(7,196,44,.2); border-color: var(--primary, #07C42C); outline: none; }
+.work-video-btn .play {
+  width: 40px; height: 40px; border-radius: 50%; background: var(--primary, #07C42C);
+  display: grid; place-items: center; flex: none;
+}
+.work-video-btn .play::before {
+  content: ""; margin-left: 3px; border-style: solid; border-width: 8px 0 8px 13px;
+  border-color: transparent transparent transparent #000;
+}
+
+.wv-modal { position: fixed; inset: 0; z-index: 9999; display: none; align-items: center; justify-content: center; padding: 24px; }
+.wv-modal.open { display: flex; }
+.wv-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.85); backdrop-filter: blur(4px); }
+.wv-dialog {
+  position: relative; width: min(1100px, 100%); max-height: calc(100vh - 48px); overflow: auto;
+  background: #0b0b0b; border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 24px;
+  display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 24px; color: #fff;
+}
+.wv-head { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.wv-head h3 { margin: 0; font-size: 22px; font-weight: 600; }
+.wv-head p { margin: 4px 0 0; color: rgba(255,255,255,.64); font-size: 14px; }
+.wv-close {
+  width: 44px; height: 44px; flex: none; border-radius: 50%; border: 1px solid rgba(255,255,255,.3);
+  background: transparent; color: #fff; font-size: 24px; line-height: 1; cursor: pointer;
+  padding: 0; display: grid; place-items: center;
+}
+.wv-close:hover, .wv-close:focus-visible { border-color: var(--primary, #07C42C); color: var(--primary, #07C42C); outline: none; }
+.wv-player { background: #000; border-radius: 12px; overflow: hidden; align-self: start; }
+.wv-player video { display: block; width: 100%; max-height: 70vh; background: #000; }
+.wv-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; align-content: start; }
+.wv-item {
+  width: 100%; display: grid; grid-template-columns: 96px minmax(0,1fr); gap: 12px; align-items: center;
+  padding: 8px; border-radius: 10px; border: 1px solid rgba(255,255,255,.12);
+  background: transparent; color: #fff; text-align: left; cursor: pointer; transition: border-color .2s, background .2s;
+}
+.wv-item img { width: 96px; height: 60px; object-fit: cover; border-radius: 6px; display: block; }
+.wv-item span { font-size: 15px; line-height: 1.3; }
+.wv-item small { display: block; margin-top: 4px; color: rgba(255,255,255,.5); font-size: 13px; }
+.wv-item:hover, .wv-item:focus-visible { border-color: rgba(255,255,255,.4); outline: none; }
+.wv-item[aria-current="true"] { border-color: var(--primary, #07C42C); background: rgba(7,196,44,.08); }
+body.wv-lock { overflow: hidden; }
+
+@media (max-width: 767px) {
+  .wv-dialog { grid-template-columns: minmax(0,1fr); padding: 16px; gap: 16px; }
+  .work-video-btn { left: 12px; top: 12px; padding: 8px 14px 8px 8px; font-size: 13px; }
+  .work-video-btn .play { width: 32px; height: 32px; }
+}
+
+/* Selected Works: Ad Campaigns graphics gallery (reuses .wv-* popup styles) */
+.wg-stage { position: relative; background: #000; border-radius: 12px; overflow: hidden; display: grid; place-items: center; min-height: 0; }
+.wg-stage img { display: block; width: 100%; max-height: 70vh; object-fit: contain; }
+.wg-nav {
+  position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; padding: 0;
+  border-radius: 50%; border: 1px solid rgba(255,255,255,.3); background: rgba(0,0,0,.6); color: #fff;
+  font-size: 22px; line-height: 1; display: grid; place-items: center; cursor: pointer;
+}
+.wg-nav:hover, .wg-nav:focus-visible { border-color: var(--primary, #07C42C); color: var(--primary, #07C42C); outline: none; }
+.wg-prev { left: 12px; } .wg-next { right: 12px; }
+.wg-count { position: absolute; right: 12px; bottom: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(0,0,0,.6); font-size: 13px; color: #fff; }
+.wg-modal .wv-item img { height: 60px; width: 60px; }
+.wg-modal .wv-item { grid-template-columns: 60px minmax(0,1fr); }
+@media (max-width: 767px) {
+  .wg-modal .wv-list { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .wg-modal .wv-item { grid-template-columns: 44px minmax(0,1fr); gap: 8px; padding: 6px; }
+  .wg-modal .wv-item img { width: 44px; height: 44px; }
+  .wg-modal .wv-item span { font-size: 13px; }
+  .wg-modal .wv-item small { display: none; }
+}
+
+/* Single-video popup (Graffiti Glide) */
+.wv-dialog.single { grid-template-columns: minmax(0, 1fr); width: min(1000px, 100%); }

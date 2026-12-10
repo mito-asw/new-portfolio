@@ -11,7 +11,7 @@
     <meta name="author" content="Adesh Wadewale">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
     <meta name="description"
-        content="Adesh Wadewale, BCA graduate specialising in Game Development. Founder of Vagabond Studios with experience in VR development, graphic design and accounting.">
+        content="Adesh Wadewale, BCA graduate specialising in Game Development. Founder of Vagabond Studios with experience in VR development, IT support and graphic design.">
 
     <!-- font -->
     <link rel="stylesheet" href="assets/fonts/fonts.css">
@@ -24,6 +24,8 @@
     <link rel="stylesheet" href="assets/css/slick.css">
     <link rel="stylesheet" href="assets/css/slick.theme.css">
     <link rel="stylesheet" type="text/css" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/work-videos.css">
+    <link rel="stylesheet" href="assets/css/education.css">
 
     <style>
         /* Keep animation targets intact while removing service backdrop artwork. */
@@ -32,7 +34,8 @@
 
     <!-- Favicon and Touch Icons  -->
     <link rel="shortcut icon" href="assets/images/logo/favicon.svg">
-    <link rel="apple-touch-icon-precomposed" href="assets/images/logo/favicon.svg">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/logo/favicon-32.png">
+    <link rel="apple-touch-icon-precomposed" href="assets/images/logo/favicon-180.png">
 <style>
         .section-brand .tool-brand { flex-direction: column; gap: 14px; }
         .section-brand .tool-brand svg { width: 48px; height: 48px; flex-shrink: 0; }
@@ -117,7 +120,7 @@
                             <div class="header-contact">
                                 <a href="mailto:adeshhwadewale@gmail.com" class="link text-caption">EMAIL ADESH</a>
                                 <p class="text-caption">
-                                    CUP <span class="clock"></span>
+                                    IST <span class="clock"></span>
                                 </p>
                             </div>
                         </div>
@@ -152,6 +155,7 @@
                                     <li><a href="#" class="link effectFade fadeUp">GAME DEVELOPER</a></li>
                                     <li><a href="#" class="link effectFade fadeUp">VR DEVELOPER</a></li>
                                     <li><a href="#" class="link effectFade fadeUp">GRAPHIC DESIGNER</a></li>
+                                    <li><a href="#" class="link effectFade fadeUp">IT SUPPORT</a></li>
                                 </ul>
                                 <div class="davies-large">
                                     <div class="effectFade fadeRotateX">
@@ -168,7 +172,7 @@
                                         GAME &amp; VR DEVELOPMENT
                                     </p>
                                     <span>
-                                        © 2025
+                                        © 2026
                                     </span>
                                 </div>
                                 <div class="bot">
@@ -199,33 +203,30 @@
                         <div class="col-md-4">
                             <div class="col-left mb-md-0">
                                 <p class="mini-title text-caption text-white-64 effectFade fadeUp">
-                                    SELECTED WORKS
+                                    MY WORKS
                                 </p>
                                 <div class="position-relative effectFade fadeUp no-div">
                                     <div class="slick-nav">
                                         <!-- Clone 1 -->
                                         <div>
-                                            <p class="text-slide text-display-2 fw-semibold">Future</p>
+                                            <p class="text-slide text-display-2 fw-semibold">Graffiti Glide</p>
                                         </div>
                                         <div>
-                                            <p class="text-slide text-display-2 fw-semibold">NexoPay</p>
+                                            <p class="text-slide text-display-2 fw-semibold">VR Showcases</p>
                                         </div>
                                         <div>
-                                            <p class="text-slide text-display-2 fw-semibold">Seeson</p>
+                                            <p class="text-slide text-display-2 fw-semibold">Ad Campaigns</p>
                                         </div>
                                         <!-- Clone 2 -->
                                         <div>
-                                            <p class="text-slide text-display-2 fw-semibold">Future</p>
+                                            <p class="text-slide text-display-2 fw-semibold">Graffiti Glide</p>
                                         </div>
                                         <div>
-                                            <p class="text-slide text-display-2 fw-semibold">NexoPay</p>
+                                            <p class="text-slide text-display-2 fw-semibold">VR Showcases</p>
                                         </div>
                                         <div>
-                                            <p class="text-slide text-display-2 fw-semibold">Seeson</p>
+                                            <p class="text-slide text-display-2 fw-semibold">Ad Campaigns</p>
                                         </div>
-                                    </div>
-                                    <div class="image-award">
-                                        <img loading="lazy" width="80" height="80" src="assets/images/item/award.svg" alt="Image">
                                     </div>
                                 </div>
                             </div>
@@ -236,33 +237,57 @@
                                     <!-- Clone 1 -->
                                     <div>
                                         <div class="image effectFade fadeZoom">
-                                            <img src="assets/images/section/work-1.jpg" alt="Image">
+                                            <img src="assets/images/section/work-graffiti.jpg" alt="Graffiti Glide, a 2D endless runner made in Unity">
+                                            <button type="button" class="work-video-btn" data-video-modal="gg-modal" aria-haspopup="dialog" aria-controls="gg-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                WATCH GAMEPLAY
+                                            </button>
                                         </div>
                                     </div>
                                     <div>
                                         <div class="image">
-                                            <img src="assets/images/section/work-2.jpg" alt="Image">
+                                            <img src="assets/images/section/work-vr.jpg" alt="VR anatomy showcase built in Unreal Engine">
+                                            <button type="button" class="work-video-btn js-open-videos" aria-haspopup="dialog" aria-controls="wv-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                WATCH VIDEOS
+                                            </button>
                                         </div>
                                     </div>
                                     <div>
                                         <div class="image">
-                                            <img src="assets/images/section/work-3.jpg" alt="Image">
+                                            <img src="assets/images/section/work-ads.jpg" alt="Advertising graphics made for Shruti Infosys">
+                                            <button type="button" class="work-video-btn js-open-graphics" aria-haspopup="dialog" aria-controls="wg-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                VIEW GRAPHICS
+                                            </button>
                                         </div>
                                     </div>
                                     <!-- Clone 2 -->
                                     <div>
                                         <div class="image">
-                                            <img src="assets/images/section/work-1.jpg" alt="Image">
+                                            <img src="assets/images/section/work-graffiti.jpg" alt="Graffiti Glide, a 2D endless runner made in Unity">
+                                            <button type="button" class="work-video-btn" data-video-modal="gg-modal" aria-haspopup="dialog" aria-controls="gg-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                WATCH GAMEPLAY
+                                            </button>
                                         </div>
                                     </div>
                                     <div>
                                         <div class="image">
-                                            <img src="assets/images/section/work-2.jpg" alt="Image">
+                                            <img src="assets/images/section/work-vr.jpg" alt="VR anatomy showcase built in Unreal Engine">
+                                            <button type="button" class="work-video-btn js-open-videos" aria-haspopup="dialog" aria-controls="wv-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                WATCH VIDEOS
+                                            </button>
                                         </div>
                                     </div>
                                     <div>
                                         <div class="image">
-                                            <img src="assets/images/section/work-3.jpg" alt="Image">
+                                            <img src="assets/images/section/work-ads.jpg" alt="Advertising graphics made for Shruti Infosys">
+                                            <button type="button" class="work-video-btn js-open-graphics" aria-haspopup="dialog" aria-controls="wg-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                VIEW GRAPHICS
+                                            </button>
                                         </div>
                                     </div>
                                 </div>
@@ -280,33 +305,33 @@
                                 <li>
                                     <div class="group-btn">
                                         <a href="#" class="tf-btn style-2">
-                                            BRANDING
+                                            UNITY
                                         </a>
                                         <a href="#" class="tf-btn style-2">
-                                            VISUAL IDENTITY
-                                        </a>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="group-btn">
-                                        <a href="#" class="tf-btn style-2">
-                                            WEBSITE DESIGN
-                                        </a>
-                                        <a href="#" class="tf-btn style-2">
-                                            BRANDING
-                                        </a>
-                                        <a href="#" class="tf-btn style-2">
-                                            VISUAL IDENTITY
+                                            C#
                                         </a>
                                     </div>
                                 </li>
                                 <li>
                                     <div class="group-btn">
                                         <a href="#" class="tf-btn style-2">
-                                            BRANDING
+                                            UNREAL ENGINE
                                         </a>
                                         <a href="#" class="tf-btn style-2">
-                                            VISUAL IDENTITY
+                                            META QUEST 2
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            VR
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#" class="tf-btn style-2">
+                                            GRAPHIC DESIGN
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            ADVERTISING
                                         </a>
                                     </div>
                                 </li>
@@ -314,33 +339,33 @@
                                 <li>
                                     <div class="group-btn">
                                         <a href="#" class="tf-btn style-2">
-                                            BRANDING
+                                            UNITY
                                         </a>
                                         <a href="#" class="tf-btn style-2">
-                                            VISUAL IDENTITY
-                                        </a>
-                                    </div>
-                                </li>
-                                <li>
-                                    <div class="group-btn">
-                                        <a href="#" class="tf-btn style-2">
-                                            WEBSITE DESIGN
-                                        </a>
-                                        <a href="#" class="tf-btn style-2">
-                                            BRANDING
-                                        </a>
-                                        <a href="#" class="tf-btn style-2">
-                                            VISUAL IDENTITY
+                                            C#
                                         </a>
                                     </div>
                                 </li>
                                 <li>
                                     <div class="group-btn">
                                         <a href="#" class="tf-btn style-2">
-                                            BRANDING
+                                            UNREAL ENGINE
                                         </a>
                                         <a href="#" class="tf-btn style-2">
-                                            VISUAL IDENTITY
+                                            META QUEST 2
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            VR
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#" class="tf-btn style-2">
+                                            GRAPHIC DESIGN
+                                        </a>
+                                        <a href="#" class="tf-btn style-2">
+                                            ADVERTISING
                                         </a>
                                     </div>
                                 </li>
@@ -361,7 +386,7 @@
                         <div class="col-6 col-md-4">
                             <div class="col-right">
                                 <p class="text-display-2 letter-space--3 fw-semibold">
-                                    20<span class="text-primary">25</span>
+                                    20<span class="text-primary">26</span>
                                 </p>
                             </div>
                         </div>
@@ -673,18 +698,18 @@
                             </h6>
                             <div class="text-color-change">
                                 <h5 class="desc letter-space--2 fw-normal ">
-                                    I’m a BCA graduate specialising in Game Development, with experience in VR, graphic design and advertising. I founded Vagabond Studios and manage accounting and payroll across two retail businesses.
+                                    I’m a BCA graduate specialising in Game Development, with experience in VR development, IT support, graphic design and advertising. I founded Vagabond Studios and provide IT support across three retail businesses.
                                 </h5>
                             </div>
                             <div class="br-line"></div>
                             <ul class="experience-list overflow-hidden">
                                 <li>Experience &amp; Education</li>
                                 <li class="effectFade fadeRight">
-                                    <p class="exp_name">Founder &amp; VR Developer · Vagabond Studios</p>
+                                    <p class="exp_name">Founder &amp; VR Developer (part-time) · Vagabond Studios</p>
                                     <p class="exp_year">Jan 2024 – Present</p>
                                 </li>
                                 <li class="effectFade fadeRight">
-                                    <p class="exp_name">Accounts Manager · Sadhana Sadi and Matching / Sushil Readymade</p>
+                                    <p class="exp_name">IT Support &amp; Systems Coordinator · Sushil Group<span class="exp_note">Family-run group of three proprietorships: Sushil Cloth Centre, Sadhana Sadi and Matching and Sushil Readymade</span></p>
                                     <p class="exp_year">Jun 2024 – Present</p>
                                 </li>
                                 <li class="effectFade fadeRight">
@@ -696,16 +721,76 @@
                                     <p class="exp_year">Feb – May 2024</p>
                                 </li>
                                 <li class="effectFade fadeRight">
-                                    <p class="exp_name">BCA, Game Development · Seamedu / TMV, Pune</p>
+                                    <p class="exp_name">BCA, Game Development · Seamedu / TMV, Pune · CGPA 8.35</p>
                                     <p class="exp_year">2021 – May 2024</p>
                                 </li>
                             </ul>
+                            <a href="assets/files/Adesh_Wadewale_Resume.pdf" class="tf-btn about-resume-btn" target="_blank" rel="noopener">
+                                DOWNLOAD RESUME
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
         <!-- About Me -->
+        <!-- Education & Training -->
+        <section class="section-education flat-spacing" id="educationScroll">
+            <div class="container">
+                <div class="s-header">
+                    <h2 class="text-display-2 letter-space--3 fw-semibold effectFade fadeUp">
+                        Education &amp; Training
+                    </h2>
+                </div>
+                <article class="edu-card edu-next">
+                    <p class="edu-year">What's next · Feb 2027 – Nov 2028</p>
+                    <h3 class="edu-title">Master of Cyber Security</h3>
+                    <p class="edu-org">The University of Queensland, Brisbane · Offer received · Full time, 4 semesters</p>
+                    <p class="edu-text">My IT support work across three retail businesses, especially keeping billing data backed up, secure and recoverable, showed me how much small businesses depend on security. I started building that foundation with TryHackMe's Pre Security path, and this degree is my next step from game and systems work into cybersecurity.</p>
+                </article>
+                <div class="edu-grid">
+                    <article class="edu-card edu-main">
+                        <p class="edu-year">2021 – May 2024</p>
+                        <h3 class="edu-title">Bachelor of Computer Applications, Game Development</h3>
+                        <p class="edu-org">Tilak Maharashtra Vidyapeeth, Pune (awarding university)<br>Seamedu School of Pro-Expressionism, Pune (teaching institute)</p>
+                        <ul class="edu-facts">
+                            <li><span>CGPA</span>8.35</li>
+                            <li><span>Overall</span>78.91%</li>
+                        </ul>
+                        <p class="edu-label">Relevant coursework</p>
+                        <ul class="edu-tags">
+                            <li>Data Structures</li><li>Artificial Intelligence</li><li>Software Engineering</li><li>Human-Computer Interaction</li><li>Virtual &amp; Augmented Reality</li><li>Multiplayer Programming</li><li>Unity &amp; Unreal Engine Development</li>
+                        </ul>
+                        <p class="edu-label">Final-year project</p>
+                        <p class="edu-text">Graffiti Glide, a solo 2D endless runner built in Unity with C# (2023 – 2024).</p>
+                    </article>
+                    <div class="edu-side">
+                        <article class="edu-card">
+                            <p class="edu-year">2021</p>
+                            <h3 class="edu-title">Higher Secondary Certificate, Science</h3>
+                            <p class="edu-org">Maharashtra State Board · Overall 82.50%</p>
+                            <p class="edu-text">Physics, Chemistry, Mathematics and Computer Science.</p>
+                        </article>
+                        <article class="edu-card">
+                            <p class="edu-year">Training</p>
+                            <ul class="edu-list">
+                                <li>Pre Security (SEC0) Certification <span>TryHackMe · 2026</span></li>
+                                <li>Unreal Engine 5 C++ Developer: Learn C++ &amp; Make Video Games <span>Udemy</span></li>
+                                <li>Unity Essentials <span>Unity Learn</span></li>
+                            </ul>
+                        </article>
+                        <article class="edu-card">
+                            <p class="edu-year">Languages</p>
+                            <p class="edu-text">English, Hindi, Marathi</p>
+                        </article>
+                    </div>
+                </div>
+                <div class="edu-actions">
+                    <a href="assets/files/Adesh_Wadewale_Resume.pdf" class="tf-btn" target="_blank" rel="noopener">DOWNLOAD RESUME (PDF)</a>
+                </div>
+            </div>
+        </section>
+        <!-- /Education & Training -->
         <!-- Brand -->
         <div class="section-brand flat-spacing">
             <div class="container">
@@ -721,139 +806,45 @@
                     <a href="https://www.adobe.com/products/photoshop.html" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Adobe Photoshop"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="48" height="48" aria-hidden="true" focusable="false"><path fill="#001e36" d="M22.667 1.6h82.666C117.867 1.6 128 11.733 128 24.267v79.466c0 12.534-10.133 22.667-22.667 22.667H22.667C10.133 126.4 0 116.267 0 103.733V24.267C0 11.733 10.133 1.6 22.667 1.6Z"/><path fill="#31a8ff" d="M45.867 33.333c-1.6 0-3.2 0-4.853.054-1.654.053-3.201.053-4.641.107-1.44.053-2.773.053-4.053.106-1.227.053-2.08.053-2.987.053-.373 0-.533.213-.533.587v54.88c0 .48.213.694.64.694h10.347c.373-.054.64-.374.586-.747v-17.12c1.013 0 1.76 0 2.294.053.533.053 1.386.053 2.666.053 4.374 0 8.374-.48 12-1.813 3.467-1.28 6.454-3.52 8.587-6.507 2.133-2.986 3.2-6.773 3.2-11.36 0-2.4-.426-4.693-1.226-6.933A16.98 16.98 0 0 0 64 39.36a19.049 19.049 0 0 0-7.147-4.374c-2.987-1.12-6.613-1.653-10.986-1.653Zm1.19 10.505c1.9.036 3.75.368 5.476 1.068 1.547.587 2.827 1.654 3.734 3.04a8.779 8.779 0 0 1 1.227 4.748c0 2.346-.534 4.16-1.654 5.493-1.174 1.333-2.667 2.347-4.373 2.827-1.974.64-4.054.959-6.134.959h-2.827c-.64 0-1.332-.053-2.079-.106v-17.92c.373-.054 1.12-.107 2.187-.053 1.013-.054 2.239-.054 3.626-.054.273-.007.546-.008.817-.002zm44.73 2.723c-3.787 0-6.934.586-9.44 1.866-2.293 1.067-4.267 2.773-5.6 4.906-1.173 1.974-1.814 4.16-1.814 6.454a11.447 11.447 0 0 0 1.227 5.44 13.809 13.809 0 0 0 4.054 4.533 32.629 32.629 0 0 0 7.573 3.84c2.613 1.013 4.373 1.813 5.227 2.506.853.694 1.28 1.387 1.28 2.134 0 .96-.587 1.867-1.44 2.24-.96.48-2.4.747-4.427.747-2.133 0-4.267-.267-6.294-.8a22.834 22.834 0 0 1-6.613-2.613c-.16-.107-.32-.16-.48-.053-.16.106-.213.319-.213.479v9.28c-.053.427.213.8.587 1.013a21.49 21.49 0 0 0 5.44 1.707c2.4.48 4.799.693 7.252.693 3.84 0 7.041-.586 9.654-1.706 2.4-.96 4.48-2.613 5.973-4.747a12.41 12.41 0 0 0 2.08-7.093 11.512 11.512 0 0 0-1.226-5.493c-1.014-1.814-2.454-3.307-4.214-4.427a38.625 38.625 0 0 0-8.213-3.894 48.784 48.784 0 0 1-3.787-1.76c-.693-.373-1.333-.853-1.813-1.44-.32-.427-.533-.906-.533-1.386 0-.48.16-1.013.426-1.44.374-.533.96-.907 1.653-1.067 1.014-.266 2.134-.427 3.2-.374 2.027 0 4 .267 5.974.694 1.814.373 3.52.96 5.12 1.814.213.106.48.106.96 0a.656.656 0 0 0 .267-.534v-8.693c0-.214-.054-.427-.107-.64-.107-.213-.32-.427-.533-.48A18.762 18.762 0 0 0 98.4 47.04a45.98 45.98 0 0 0-6.613-.48z"/></svg>
 <span>Adobe Photoshop</span></a>
                     <a href="https://www.adobe.com/products/premiere.html" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Adobe Premiere Pro"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="48" height="48" aria-hidden="true" focusable="false"><path fill="#2A0634" d="M0 0h128v128H0z"/><path fill="#E976B9" d="M0 0v128h128V0H0zm123 123H5V5h118v118z"/><path fill="#E976B9" d="M69 47.1c-.1-9.4-7.8-16.9-17.2-16.8H33.3v58.5h9.6V67.5h8.3C61 67.4 69 59.3 69 49.4v-2.3zm-9.6 3c0 5-4.1 9.1-9.1 9.1h-7.4V38.5h7.4c5 0 9.1 4.1 9.1 9.1v2.5zM77.1 88.8V48.9s10.2-5.1 20.2-3.8v8.3s-7 0-10.1 1.3v34.2H77.1z"/></svg><span>Adobe Premiere Pro</span></a>
-                    <a href="https://www.figma.com/" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Figma"><svg width="48" height="48" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><path fill="#0acf83" d="M45.5 129c11.9 0 21.5-9.6 21.5-21.5V86H45.5C33.6 86 24 95.6 24 107.5S33.6 129 45.5 129zm0 0"/><path fill="#a259ff" d="M24 64.5C24 52.6 33.6 43 45.5 43H67v43H45.5C33.6 86 24 76.4 24 64.5zm0 0"/><path fill="#f24e1e" d="M24 21.5C24 9.6 33.6 0 45.5 0H67v43H45.5C33.6 43 24 33.4 24 21.5zm0 0"/><path fill="#ff7262" d="M67 0h21.5C100.4 0 110 9.6 110 21.5S100.4 43 88.5 43H67zm0 0"/><path fill="#1abcfe" d="M110 64.5c0 11.9-9.6 21.5-21.5 21.5S67 76.4 67 64.5 76.6 43 88.5 43 110 52.6 110 64.5zm0 0"/></svg><span>Figma</span></a>
-                    <a href="https://github.com/" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg class="tool-monochrome" width="48" height="48" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128"><g fill="#fff"><path fill-rule="evenodd" clip-rule="evenodd" d="M64 5.103c-33.347 0-60.388 27.035-60.388 60.388 0 26.682 17.303 49.317 41.297 57.303 3.017.56 4.125-1.31 4.125-2.905 0-1.44-.056-6.197-.082-11.243-16.8 3.653-20.345-7.125-20.345-7.125-2.747-6.98-6.705-8.836-6.705-8.836-5.48-3.748.413-3.67.413-3.67 6.063.425 9.257 6.223 9.257 6.223 5.386 9.23 14.127 6.562 17.573 5.02.542-3.903 2.107-6.568 3.834-8.076-13.413-1.525-27.514-6.704-27.514-29.843 0-6.593 2.36-11.98 6.223-16.21-.628-1.52-2.695-7.662.584-15.98 0 0 5.07-1.623 16.61 6.19C53.7 35 58.867 34.327 64 34.304c5.13.023 10.3.694 15.127 2.033 11.526-7.813 16.59-6.19 16.59-6.19 3.287 8.317 1.22 14.46.593 15.98 3.872 4.23 6.215 9.617 6.215 16.21 0 23.194-14.127 28.3-27.574 29.796 2.167 1.874 4.097 5.55 4.097 11.183 0 8.08-.07 14.583-.07 16.572 0 1.607 1.088 3.49 4.148 2.897 23.98-7.994 41.263-30.622 41.263-57.294C124.388 32.14 97.35 5.104 64 5.104z"/><path d="M26.484 91.806c-.133.3-.605.39-1.035.185-.44-.196-.685-.605-.543-.906.13-.31.603-.395 1.04-.188.44.197.69.61.537.91zm2.446 2.729c-.287.267-.85.143-1.232-.28-.396-.42-.47-.983-.177-1.254.298-.266.844-.14 1.24.28.394.426.472.984.17 1.255zM31.312 98.012c-.37.258-.976.017-1.35-.52-.37-.538-.37-1.183.01-1.44.373-.258.97-.025 1.35.507.368.545.368 1.19-.01 1.452zm3.261 3.361c-.33.365-1.036.267-1.552-.23-.527-.487-.674-1.18-.343-1.544.336-.366 1.045-.264 1.564.23.527.486.686 1.18.333 1.543zm4.5 1.951c-.147.473-.825.688-1.51.486-.683-.207-1.13-.76-.99-1.238.14-.477.823-.7 1.512-.485.683.206 1.13.756.988 1.237zm4.943.361c.017.498-.563.91-1.28.92-.723.017-1.308-.387-1.315-.877 0-.503.568-.91 1.29-.924.717-.013 1.306.387 1.306.88zm4.598-.782c.086.485-.413.984-1.126 1.117-.7.13-1.35-.172-1.44-.653-.086-.498.422-.997 1.122-1.126.714-.123 1.354.17 1.444.663zm0 0"/></g></svg><span>GitHub</span></a>
-                <a href="https://openai.com/codex/" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Codex"><svg class="tool-monochrome" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="48" height="48" aria-hidden="true" focusable="false"><title>OpenAI</title><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></svg><span>Codex</span></a>
-                    <a href="https://claude.com/product/claude-code" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Claude Code"><svg class="tool-monochrome" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" width="48" height="48" aria-hidden="true" focusable="false"><title>Claude</title><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg><span>Claude Code</span></a>
                     <a href="https://tallysolutions.com/" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Tally"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="3" width="32" height="42" rx="5" fill="none" stroke="#fff" stroke-width="2.5"/><rect x="13" y="9" width="22" height="9" rx="1.5" fill="#0099cc"/><path d="M14 25h3m6 0h3m6 0h3M14 32h3m6 0h3m6 0h3M14 39h3m6 0h3m6 0h3" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><span>Tally</span></a>
+                    <a href="https://visualstudio.microsoft.com/" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Visual Studio"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="6" width="40" height="36" rx="6" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M19 17l-7 7 7 7M29 17l7 7-7 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Visual Studio</span></a>
+                    <a href="https://www.canva.com/" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Canva"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M31 17.5a9 9 0 1 0 0 13" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg><span>Canva</span></a>
+                    <a href="https://www.microsoft.com/microsoft-365" class="img-brand tool-brand" target="_blank" rel="noopener noreferrer" aria-label="Microsoft Office"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="7" width="15" height="15" rx="2" fill="#fff"/><rect x="26" y="7" width="15" height="15" rx="2" fill="none" stroke="#fff" stroke-width="2.5"/><rect x="7" y="26" width="15" height="15" rx="2" fill="none" stroke="#fff" stroke-width="2.5"/><rect x="26" y="26" width="15" height="15" rx="2" fill="#fff"/></svg><span>Microsoft Office</span></a>
                 </div>
             </div>
         </div>
         <!-- /Brand -->
         
         <!-- Testimonial -->
-        <!-- Generic male avatar illustrations by OpenMoji (https://openmoji.org/), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). SVG artwork unchanged. -->
         <section class="section-testimonial flat-spacing tf-btn-swiper-main">
-            <h6 class="mini-title text-caption text-white-64 text-center">
-                CLIENT TESTIMONIALS
-            </h6>
-            <div dir="ltr" class="swiper tf-swiper swiper-testimonial" data-preview="2.59" data-tablet="2.2" data-mobile-sm="1.5" data-mobile="1.2"
-                data-loop="true" data-center="true" data-space-lg="40" data-space-md="30" data-space="15" data-init="1">
-                <div class="swiper-wrapper">
-                    <!-- item 1 -->
-                    <div class="swiper-slide">
-                        <div class="testimonial-v01">
-                            <div class="tes-author">
-                                <div class="author_image">
-                                    <img loading="lazy" width="437" height="328" src="data:image/svg+xml,%3Csvg%20id%3D%22emoji%22%20viewBox%3D%220%200%2072%2072%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%3Cg%20id%3D%22color%22%3E%0A%20%20%20%20%3Cg%20id%3D%22color-2%22%3E%0A%20%20%20%20%20%20%3Cpath%20fill%3D%22%2392D3F5%22%20d%3D%22M55%2C61v-4c0-5-5-9-10-9c-6%2C5-12%2C5-18%2C0c-5%2C0-10%2C4-10%2C9v4H55z%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22skin%22%3E%0A%20%20%20%20%3Cpath%20fill%3D%22%23FCEA2B%22%20d%3D%22M42.2%2C20c1.2%2C0.1%2C3.2%2C1.5%2C5%2C8.7v0.4c-0.4805%2C2.0059-1.1849%2C3.9515-2.1%2C5.8c0%2C0-1.9%2C3-2.7-1.2%20c-4.2842-1.2003-8.8158-1.2003-13.1%2C0c-0.8%2C4.2-2.7%2C1.2-2.7%2C1.2c-0.9151-1.8485-1.6195-3.7941-2.1-5.8v-0.4%20c2.8-11.1%2C6.2-8.6%2C6.2-8.6c4.4%2C1.9%2C4.8%2C2.2%2C10.6%2C0c0%2C0%2C0.5-0.2%2C1.2-0.5L42.2%2C20z%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2230.6%22%20y%3D%2235.2%22%20width%3D%2211%22%20height%3D%227.6%22%20fill%3D%22%23FCEA2B%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22hair%22%3E%0A%20%20%20%20%3Cpath%20fill%3D%22%23F1B31C%22%20d%3D%22M47.1%2C29v-0.4c-1.8-7.2-3.8-8.6-5-8.7v-0.3c-0.3493%2C0.177-0.7186%2C0.3113-1.1%2C0.4c-5.8%2C2.2-6.1%2C1.9-10.6%2C0%20c0%2C0-3.4-2.5-6.2%2C8.6V29c-1.2142-4.4858-0.4886-9.2753%2C2-13.2c3.2-4.9%2C12.9-2.4%2C12.9-2.4l3.1-2.4l1.1%2C3.1l3.6-2.4%20c0.7247%2C1.8456%2C0.249%2C3.9466-1.2%2C5.3l0%2C0l0.1%2C0.1C47.5834%2C20.8007%2C48.0423%2C25.0015%2C47.1%2C29z%20M45.4%2C40.3%20c-0.5279%2C1.0216-1.2398%2C1.9369-2.1%2C2.7c-2.0473%2C1.7647-4.702%2C2.6615-7.4%2C2.5h-0.3c-2.698%2C0.1615-5.3527-0.7353-7.4-2.5%20c-0.8311-0.7899-1.539-1.7-2.1-2.7c-1.474-2.723-2.1336-5.8125-1.9-8.9c0.1-1%2C0.1-2%2C0.1-2.4c0.4805%2C2.0059%2C1.1849%2C3.9515%2C2.1%2C5.8%20c0%2C0%2C2%2C3%2C2.7-1.2c4.2842-1.2003%2C8.8158-1.2003%2C13.1%2C0c0.8%2C4.2%2C2.7%2C1.2%2C2.7%2C1.2c0.9151-1.8485%2C1.6195-3.7941%2C2.1-5.8%20c0.1887%2C0.7864%2C0.2894%2C1.5913%2C0.3%2C2.4C47.5336%2C34.4875%2C46.874%2C37.577%2C45.4%2C40.3z%20M40%2C37.1c-0.0012-0.5518-0.4482-0.9988-1-1%20l-3.1%2C1.5l-3-1.5c-0.5209-0.0314-0.9686%2C0.3653-1%2C0.8862c-0.0023%2C0.0379-0.0023%2C0.0759%2C0%2C0.1138V39c0%2C0.7%2C1.6%2C2%2C4%2C2s4-1.3%2C4-2v-1.9%20H40z%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22line%22%3E%0A%20%20%20%20%3Cg%20id%3D%22color-3%22%3E%0A%20%20%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M55%2C60v-3c0-5-5-9-10-9%20c-6%2C5-12%2C5-18%2C0c-5%2C0-10%2C4-10%2C9v3%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Cpath%20d%3D%22M40%2C26.7c1.1046%2C0%2C2%2C0.8954%2C2%2C2s-0.8954%2C2-2%2C2s-2-0.8954-2-2C38.0032%2C27.5968%2C38.8968%2C26.7032%2C40%2C26.7z%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M39.9%2C36.5c0.2165%2C0.4972-0.0061%2C1.0761-0.5%2C1.3c-1.0802%2C0.5583-2.2845%2C0.8336-3.5%2C0.8%20c-1.1781-0.0154-2.3386-0.2885-3.4-0.8c-0.4939-0.2239-0.7165-0.8028-0.5-1.3c0.1865-0.4504%2C0.7028-0.6643%2C1.1531-0.4778%20c0.0513%2C0.0212%2C0.1005%2C0.0473%2C0.1469%2C0.0778c1.5809%2C0.9%2C3.5191%2C0.9%2C5.1%2C0C38.9251%2C35.7994%2C39.5943%2C35.9779%2C39.9%2C36.5z%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2C26.7c1.1046%2C0%2C2%2C0.8954%2C2%2C2s-0.8954%2C2-2%2C2c-1.1046%2C0-2-0.8954-2-2C30.0032%2C27.5968%2C30.8968%2C26.7032%2C32%2C26.7z%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M24.3%2C29%20c0%2C0.4%2C0%2C1.4-0.1%2C2.4c-0.2336%2C3.0875%2C0.426%2C6.177%2C1.9%2C8.9c0.561%2C1%2C1.2689%2C1.9101%2C2.1%2C2.7c2.0541%2C1.7528%2C4.7038%2C2.6479%2C7.4%2C2.5%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M47.2%2C28.7v0.4%20c-0.4805%2C2.0059-1.1849%2C3.9515-2.1%2C5.8c0%2C0-1.9%2C3-2.7-1.2c-4.2842-1.2003-8.8158-1.2003-13.1%2C0c-0.8%2C4.2-2.7%2C1.2-2.7%2C1.2%20c-0.9151-1.8485-1.6195-3.7941-2.1-5.8c0-0.1-0.2-1.3-0.2-1.5%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M47.2%2C29%20c0%2C0.4%2C0.1%2C1.4%2C0.1%2C2.4c0.2336%2C3.0875-0.426%2C6.177-1.9%2C8.9c-0.5279%2C1.0216-1.2398%2C1.9369-2.1%2C2.7%20c-2.0473%2C1.7647-4.702%2C2.6615-7.4%2C2.5h-0.3%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M24.3%2C29%20c-1.2142-4.4858-0.4886-9.2753%2C2-13.2c3.2-4.9%2C12.9-2.4%2C12.9-2.4l3.1-2.4l1.1%2C3.1l3.4-2.5c0.7247%2C1.8456%2C0.249%2C3.9466-1.2%2C5.3%20c-1.0075%2C1.0362-2.193%2C1.883-3.5%2C2.5c-0.3734%2C0.2244-0.7777%2C0.3928-1.2%2C0.5c-5.8%2C2.2-6.1%2C1.9-10.6%2C0c0%2C0-3.3-2.5-6.1%2C8.6z%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M42%2C19.9h0.2%20c1.2%2C0.1%2C3.2%2C1.5%2C5%2C8.7%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M45.8%2C17.1%20c1.787%2C3.6977%2C2.28%2C7.8885%2C1.4%2C11.9%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E" alt="Generic male avatar illustration" title="Illustration by OpenMoji — CC BY-SA 4.0; not a client photograph">
-                                </div>
-                                <div class="author_info">
-                                    <h6 class="info__name text-body-1 letter-space--1">Ayush Agarwal</h6>
-                                    <p class="info__duty">Owner, Shruti Infosys</p>
-                                </div>
-                            </div>
-                            <div class="br-line"></div>
-                            <p class="tes-text text-body-1">
-                                “Adesh reimagined our digital presence. The site is striking, fast, and intuitive—engaging visitors while
-                                clearly
-                                expressing our brand.”
-                            </p>
-                        </div>
-                    </div>
-                    <!-- item 2 -->
-                    <div class="swiper-slide">
-                        <div class="testimonial-v01">
-                            <div class="tes-author">
-                                <div class="author_image">
-                                    <img loading="lazy" width="437" height="328" src="data:image/svg+xml,%3Csvg%20id%3D%22emoji%22%20viewBox%3D%220%200%2072%2072%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%3Cg%20id%3D%22color%22%3E%0A%20%20%20%20%3Cg%20id%3D%22color-2%22%3E%0A%20%20%20%20%20%20%3Cpath%20fill%3D%22%2392D3F5%22%20d%3D%22M55%2C61v-4c0-5-5-9-10-9c-6%2C5-12%2C5-18%2C0c-5%2C0-10%2C4-10%2C9v4H55z%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22skin%22%3E%0A%20%20%20%20%3Cpath%20fill%3D%22%23FCEA2B%22%20d%3D%22M42.2%2C20c1.2%2C0.1%2C3.2%2C1.5%2C5%2C8.7v0.4c-0.4805%2C2.0059-1.1849%2C3.9515-2.1%2C5.8c0%2C0-1.9%2C3-2.7-1.2%20c-4.2842-1.2003-8.8158-1.2003-13.1%2C0c-0.8%2C4.2-2.7%2C1.2-2.7%2C1.2c-0.9151-1.8485-1.6195-3.7941-2.1-5.8v-0.4%20c2.8-11.1%2C6.2-8.6%2C6.2-8.6c4.4%2C1.9%2C4.8%2C2.2%2C10.6%2C0c0%2C0%2C0.5-0.2%2C1.2-0.5L42.2%2C20z%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2230.6%22%20y%3D%2235.2%22%20width%3D%2211%22%20height%3D%227.6%22%20fill%3D%22%23FCEA2B%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22hair%22%3E%0A%20%20%20%20%3Cpath%20fill%3D%22%23F1B31C%22%20d%3D%22M47.1%2C29v-0.4c-1.8-7.2-3.8-8.6-5-8.7v-0.3c-0.3493%2C0.177-0.7186%2C0.3113-1.1%2C0.4c-5.8%2C2.2-6.1%2C1.9-10.6%2C0%20c0%2C0-3.4-2.5-6.2%2C8.6V29c-1.2142-4.4858-0.4886-9.2753%2C2-13.2c3.2-4.9%2C12.9-2.4%2C12.9-2.4l3.1-2.4l1.1%2C3.1l3.6-2.4%20c0.7247%2C1.8456%2C0.249%2C3.9466-1.2%2C5.3l0%2C0l0.1%2C0.1C47.5834%2C20.8007%2C48.0423%2C25.0015%2C47.1%2C29z%20M45.4%2C40.3%20c-0.5279%2C1.0216-1.2398%2C1.9369-2.1%2C2.7c-2.0473%2C1.7647-4.702%2C2.6615-7.4%2C2.5h-0.3c-2.698%2C0.1615-5.3527-0.7353-7.4-2.5%20c-0.8311-0.7899-1.539-1.7-2.1-2.7c-1.474-2.723-2.1336-5.8125-1.9-8.9c0.1-1%2C0.1-2%2C0.1-2.4c0.4805%2C2.0059%2C1.1849%2C3.9515%2C2.1%2C5.8%20c0%2C0%2C2%2C3%2C2.7-1.2c4.2842-1.2003%2C8.8158-1.2003%2C13.1%2C0c0.8%2C4.2%2C2.7%2C1.2%2C2.7%2C1.2c0.9151-1.8485%2C1.6195-3.7941%2C2.1-5.8%20c0.1887%2C0.7864%2C0.2894%2C1.5913%2C0.3%2C2.4C47.5336%2C34.4875%2C46.874%2C37.577%2C45.4%2C40.3z%20M40%2C37.1c-0.0012-0.5518-0.4482-0.9988-1-1%20l-3.1%2C1.5l-3-1.5c-0.5209-0.0314-0.9686%2C0.3653-1%2C0.8862c-0.0023%2C0.0379-0.0023%2C0.0759%2C0%2C0.1138V39c0%2C0.7%2C1.6%2C2%2C4%2C2s4-1.3%2C4-2v-1.9%20H40z%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22line%22%3E%0A%20%20%20%20%3Cg%20id%3D%22color-3%22%3E%0A%20%20%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M55%2C60v-3c0-5-5-9-10-9%20c-6%2C5-12%2C5-18%2C0c-5%2C0-10%2C4-10%2C9v3%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Cpath%20d%3D%22M40%2C26.7c1.1046%2C0%2C2%2C0.8954%2C2%2C2s-0.8954%2C2-2%2C2s-2-0.8954-2-2C38.0032%2C27.5968%2C38.8968%2C26.7032%2C40%2C26.7z%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M39.9%2C36.5c0.2165%2C0.4972-0.0061%2C1.0761-0.5%2C1.3c-1.0802%2C0.5583-2.2845%2C0.8336-3.5%2C0.8%20c-1.1781-0.0154-2.3386-0.2885-3.4-0.8c-0.4939-0.2239-0.7165-0.8028-0.5-1.3c0.1865-0.4504%2C0.7028-0.6643%2C1.1531-0.4778%20c0.0513%2C0.0212%2C0.1005%2C0.0473%2C0.1469%2C0.0778c1.5809%2C0.9%2C3.5191%2C0.9%2C5.1%2C0C38.9251%2C35.7994%2C39.5943%2C35.9779%2C39.9%2C36.5z%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2C26.7c1.1046%2C0%2C2%2C0.8954%2C2%2C2s-0.8954%2C2-2%2C2c-1.1046%2C0-2-0.8954-2-2C30.0032%2C27.5968%2C30.8968%2C26.7032%2C32%2C26.7z%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M24.3%2C29%20c0%2C0.4%2C0%2C1.4-0.1%2C2.4c-0.2336%2C3.0875%2C0.426%2C6.177%2C1.9%2C8.9c0.561%2C1%2C1.2689%2C1.9101%2C2.1%2C2.7c2.0541%2C1.7528%2C4.7038%2C2.6479%2C7.4%2C2.5%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M47.2%2C28.7v0.4%20c-0.4805%2C2.0059-1.1849%2C3.9515-2.1%2C5.8c0%2C0-1.9%2C3-2.7-1.2c-4.2842-1.2003-8.8158-1.2003-13.1%2C0c-0.8%2C4.2-2.7%2C1.2-2.7%2C1.2%20c-0.9151-1.8485-1.6195-3.7941-2.1-5.8c0-0.1-0.2-1.3-0.2-1.5%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M47.2%2C29%20c0%2C0.4%2C0.1%2C1.4%2C0.1%2C2.4c0.2336%2C3.0875-0.426%2C6.177-1.9%2C8.9c-0.5279%2C1.0216-1.2398%2C1.9369-2.1%2C2.7%20c-2.0473%2C1.7647-4.702%2C2.6615-7.4%2C2.5h-0.3%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M24.3%2C29%20c-1.2142-4.4858-0.4886-9.2753%2C2-13.2c3.2-4.9%2C12.9-2.4%2C12.9-2.4l3.1-2.4l1.1%2C3.1l3.4-2.5c0.7247%2C1.8456%2C0.249%2C3.9466-1.2%2C5.3%20c-1.0075%2C1.0362-2.193%2C1.883-3.5%2C2.5c-0.3734%2C0.2244-0.7777%2C0.3928-1.2%2C0.5c-5.8%2C2.2-6.1%2C1.9-10.6%2C0c0%2C0-3.3-2.5-6.1%2C8.6z%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M42%2C19.9h0.2%20c1.2%2C0.1%2C3.2%2C1.5%2C5%2C8.7%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M45.8%2C17.1%20c1.787%2C3.6977%2C2.28%2C7.8885%2C1.4%2C11.9%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E" alt="Generic male avatar illustration" title="Illustration by OpenMoji — CC BY-SA 4.0; not a client photograph">
-                                </div>
-                                <div class="author_info">
-                                    <h6 class="info__name text-body-1 letter-space--1">Er. Abhijit Mohanty</h6>
-                                    <p class="info__duty">Director of Arya Design Studio</p>
-                                </div>
-                            </div>
-                            <div class="br-line"></div>
-                            <p class="tes-text text-body-1">
-                                “Working with Adesh was seamless. He nailed our vision and delivered a modern, functional website that feels
-                                distinctly
-                                ours.”
-                            </p>
-                        </div>
-                    </div>
-                    <!-- item 3 -->
-                    
-                    <!-- item 2 -->
-                    <div class="swiper-slide">
-                        <div class="testimonial-v01">
-                            <div class="tes-author">
-                                <div class="author_image">
-                                    <img loading="lazy" width="437" height="328" src="data:image/svg+xml,%3Csvg%20id%3D%22emoji%22%20viewBox%3D%220%200%2072%2072%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%20%20%3Cg%20id%3D%22color%22%3E%0A%20%20%20%20%3Cg%20id%3D%22color-2%22%3E%0A%20%20%20%20%20%20%3Cpath%20fill%3D%22%2392D3F5%22%20d%3D%22M55%2C61v-4c0-5-5-9-10-9c-6%2C5-12%2C5-18%2C0c-5%2C0-10%2C4-10%2C9v4H55z%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22skin%22%3E%0A%20%20%20%20%3Cpath%20fill%3D%22%23FCEA2B%22%20d%3D%22M42.2%2C20c1.2%2C0.1%2C3.2%2C1.5%2C5%2C8.7v0.4c-0.4805%2C2.0059-1.1849%2C3.9515-2.1%2C5.8c0%2C0-1.9%2C3-2.7-1.2%20c-4.2842-1.2003-8.8158-1.2003-13.1%2C0c-0.8%2C4.2-2.7%2C1.2-2.7%2C1.2c-0.9151-1.8485-1.6195-3.7941-2.1-5.8v-0.4%20c2.8-11.1%2C6.2-8.6%2C6.2-8.6c4.4%2C1.9%2C4.8%2C2.2%2C10.6%2C0c0%2C0%2C0.5-0.2%2C1.2-0.5L42.2%2C20z%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2230.6%22%20y%3D%2235.2%22%20width%3D%2211%22%20height%3D%227.6%22%20fill%3D%22%23FCEA2B%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22hair%22%3E%0A%20%20%20%20%3Cpath%20fill%3D%22%23F1B31C%22%20d%3D%22M47.1%2C29v-0.4c-1.8-7.2-3.8-8.6-5-8.7v-0.3c-0.3493%2C0.177-0.7186%2C0.3113-1.1%2C0.4c-5.8%2C2.2-6.1%2C1.9-10.6%2C0%20c0%2C0-3.4-2.5-6.2%2C8.6V29c-1.2142-4.4858-0.4886-9.2753%2C2-13.2c3.2-4.9%2C12.9-2.4%2C12.9-2.4l3.1-2.4l1.1%2C3.1l3.6-2.4%20c0.7247%2C1.8456%2C0.249%2C3.9466-1.2%2C5.3l0%2C0l0.1%2C0.1C47.5834%2C20.8007%2C48.0423%2C25.0015%2C47.1%2C29z%20M45.4%2C40.3%20c-0.5279%2C1.0216-1.2398%2C1.9369-2.1%2C2.7c-2.0473%2C1.7647-4.702%2C2.6615-7.4%2C2.5h-0.3c-2.698%2C0.1615-5.3527-0.7353-7.4-2.5%20c-0.8311-0.7899-1.539-1.7-2.1-2.7c-1.474-2.723-2.1336-5.8125-1.9-8.9c0.1-1%2C0.1-2%2C0.1-2.4c0.4805%2C2.0059%2C1.1849%2C3.9515%2C2.1%2C5.8%20c0%2C0%2C2%2C3%2C2.7-1.2c4.2842-1.2003%2C8.8158-1.2003%2C13.1%2C0c0.8%2C4.2%2C2.7%2C1.2%2C2.7%2C1.2c0.9151-1.8485%2C1.6195-3.7941%2C2.1-5.8%20c0.1887%2C0.7864%2C0.2894%2C1.5913%2C0.3%2C2.4C47.5336%2C34.4875%2C46.874%2C37.577%2C45.4%2C40.3z%20M40%2C37.1c-0.0012-0.5518-0.4482-0.9988-1-1%20l-3.1%2C1.5l-3-1.5c-0.5209-0.0314-0.9686%2C0.3653-1%2C0.8862c-0.0023%2C0.0379-0.0023%2C0.0759%2C0%2C0.1138V39c0%2C0.7%2C1.6%2C2%2C4%2C2s4-1.3%2C4-2v-1.9%20H40z%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20id%3D%22line%22%3E%0A%20%20%20%20%3Cg%20id%3D%22color-3%22%3E%0A%20%20%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M55%2C60v-3c0-5-5-9-10-9%20c-6%2C5-12%2C5-18%2C0c-5%2C0-10%2C4-10%2C9v3%22%2F%3E%0A%20%20%20%20%3C%2Fg%3E%0A%20%20%20%20%3Cpath%20d%3D%22M40%2C26.7c1.1046%2C0%2C2%2C0.8954%2C2%2C2s-0.8954%2C2-2%2C2s-2-0.8954-2-2C38.0032%2C27.5968%2C38.8968%2C26.7032%2C40%2C26.7z%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M39.9%2C36.5c0.2165%2C0.4972-0.0061%2C1.0761-0.5%2C1.3c-1.0802%2C0.5583-2.2845%2C0.8336-3.5%2C0.8%20c-1.1781-0.0154-2.3386-0.2885-3.4-0.8c-0.4939-0.2239-0.7165-0.8028-0.5-1.3c0.1865-0.4504%2C0.7028-0.6643%2C1.1531-0.4778%20c0.0513%2C0.0212%2C0.1005%2C0.0473%2C0.1469%2C0.0778c1.5809%2C0.9%2C3.5191%2C0.9%2C5.1%2C0C38.9251%2C35.7994%2C39.5943%2C35.9779%2C39.9%2C36.5z%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M32%2C26.7c1.1046%2C0%2C2%2C0.8954%2C2%2C2s-0.8954%2C2-2%2C2c-1.1046%2C0-2-0.8954-2-2C30.0032%2C27.5968%2C30.8968%2C26.7032%2C32%2C26.7z%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M24.3%2C29%20c0%2C0.4%2C0%2C1.4-0.1%2C2.4c-0.2336%2C3.0875%2C0.426%2C6.177%2C1.9%2C8.9c0.561%2C1%2C1.2689%2C1.9101%2C2.1%2C2.7c2.0541%2C1.7528%2C4.7038%2C2.6479%2C7.4%2C2.5%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M47.2%2C28.7v0.4%20c-0.4805%2C2.0059-1.1849%2C3.9515-2.1%2C5.8c0%2C0-1.9%2C3-2.7-1.2c-4.2842-1.2003-8.8158-1.2003-13.1%2C0c-0.8%2C4.2-2.7%2C1.2-2.7%2C1.2%20c-0.9151-1.8485-1.6195-3.7941-2.1-5.8c0-0.1-0.2-1.3-0.2-1.5%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M47.2%2C29%20c0%2C0.4%2C0.1%2C1.4%2C0.1%2C2.4c0.2336%2C3.0875-0.426%2C6.177-1.9%2C8.9c-0.5279%2C1.0216-1.2398%2C1.9369-2.1%2C2.7%20c-2.0473%2C1.7647-4.702%2C2.6615-7.4%2C2.5h-0.3%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M24.3%2C29%20c-1.2142-4.4858-0.4886-9.2753%2C2-13.2c3.2-4.9%2C12.9-2.4%2C12.9-2.4l3.1-2.4l1.1%2C3.1l3.4-2.5c0.7247%2C1.8456%2C0.249%2C3.9466-1.2%2C5.3%20c-1.0075%2C1.0362-2.193%2C1.883-3.5%2C2.5c-0.3734%2C0.2244-0.7777%2C0.3928-1.2%2C0.5c-5.8%2C2.2-6.1%2C1.9-10.6%2C0c0%2C0-3.3-2.5-6.1%2C8.6z%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M42%2C19.9h0.2%20c1.2%2C0.1%2C3.2%2C1.5%2C5%2C8.7%22%2F%3E%0A%20%20%20%20%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23000000%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%20d%3D%22M45.8%2C17.1%20c1.787%2C3.6977%2C2.28%2C7.8885%2C1.4%2C11.9%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%3C%2Fsvg%3E" alt="Generic male avatar illustration" title="Illustration by OpenMoji — CC BY-SA 4.0; not a client photograph">
-                                </div>
-                                <div class="author_info">
-                                    <h6 class="info__name text-body-1 letter-space--1">Sushil Wadewale</h6>
-                                    <p class="info__duty">Proprietor, Sushil Readymade</p>
-                                </div>
-                            </div>
-                            <div class="br-line"></div>
-                            <p class="tes-text text-body-1">
-                                “Adesh handles our accounts, billing, salaries and payments with care. His work in Tally helps us keep
-                                our records organised and manage the day-to-day finances of Sushil Readymade.”
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="group-btn-slider">
-                    <div class="nav-prev-swiper lh-1">
-                        <i class="icon icon-arrow-caret-left fs-8"></i>
-                    </div>
-                    <div class="sw-dot-default tf-sw-pagination"></div>
-                    <div class="nav-next-swiper lh-1">
-                        <i class="icon icon-arrow-caret-right fs-8"></i>
-                    </div>
-                </div>
-            </div>
             <div class="indicator-wrap flat-spacing">
                 <div class="container">
                     <div class="row">
-                        <div class="col-md-4">
+                        <div class="col-md-6">
                             <div class="wg-indicator mb-md-0">
-                                <p class="indicate-title text-body-1">
-                                    <span class="text-primary">//</span> Projects Delivered
-                                </p>
-                                <p class="indicate-counter wg-counter text-display-1 fw-medium">
-                                    <span class="odometer" data-number="40">10</span> <span class="text-primary">+</span>
-                                </p>
-                                <p class="indicate-sub">
-                                    Creative work that drive <br>
-                                    real results
-                                </p>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="wg-indicator mb-md-0">
-                                <p class="indicate-title text-body-1">
-                                    <span class="text-primary">//</span> Clients Satisfaction
-                                </p>
-                                <p class="indicate-counter wg-counter text-display-1 fw-medium">
-                                    <span class="odometer" data-number="96">10</span> <span class="text-primary">%</span>
-                                </p>
-                                <p class="indicate-sub">
-                                    I mostly focus on <br>
-                                    exceeding expectations
-                                </p>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="wg-indicator mb-0">
                                 <p class="indicate-title text-body-1">
                                     <span class="text-primary">//</span> Years of Experience
                                 </p>
                                 <p class="indicate-counter wg-counter text-display-1 fw-medium">
-                                    <span class="odometer" data-number="10">1</span> <span class="text-primary">+</span>
+                                    <span class="odometer" data-number="2">0</span> <span class="text-primary">+</span>
                                 </p>
                                 <p class="indicate-sub">
-                                    Mastering the art of animation <br>
-                                    content and design
+                                    Building games, VR and <br>
+                                    IT systems since 2024
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="wg-indicator mb-0">
+                                <p class="indicate-title text-body-1">
+                                    <span class="text-primary">//</span> Retail Businesses Supported
+                                </p>
+                                <p class="indicate-counter wg-counter text-display-1 fw-medium">
+                                    <span class="odometer" data-number="3">0</span>
+                                </p>
+                                <p class="indicate-sub">
+                                    Networks, backups and billing <br>
+                                    systems across the Sushil Group
                                 </p>
                             </div>
                         </div>
@@ -882,16 +873,14 @@
                                 <div class="accordion-action text-body-1 letter-space--1 fw-medium collapsed" data-bs-target="#faq-1" role="button"
                                     data-bs-toggle="collapse" aria-controls="faq-1" aria-expanded="true">
                                     <span class="accordion-order">01</span>
-                                    <p class="accordion-text">How long does a project usually take?</p>
+                                    <p class="accordion-text">What kind of work do you do?</p>
                                     <div class="ic-wrap d-flex">
                                         <i class="icon icon-arrow-caret-down fs-10"></i>
                                     </div>
                                 </div>
                                 <div id="faq-1" class="collapse" data-bs-parent="#accordion-faq_list">
                                     <p class="accordion-content">
-                                        Most projects are completed within 4–8 weeks, depending on complexity, revisions, and scope. I’ll
-                                        always
-                                        provide a clear timeline before starting.
+                                        Game development, VR development and graphic design. I build VR prototypes and architectural showcases at Vagabond Studios, develop gameplay mechanics in Unity and Unreal Engine, and have designed advertising graphics for campaigns. I also work in IT support across three retail businesses.
                                     </p>
                                 </div>
                             </div>
@@ -899,16 +888,14 @@
                                 <div class="accordion-action text-body-1 letter-space--1 fw-medium " data-bs-target="#faq-2" role="button"
                                     data-bs-toggle="collapse" aria-controls="faq-2" aria-expanded="false">
                                     <span class="accordion-order">02</span>
-                                    <p class="accordion-text">Do you work with international clients?</p>
+                                    <p class="accordion-text">Which engines and tools do you use?</p>
                                     <div class="ic-wrap d-flex">
                                         <i class="icon icon-arrow-caret-down fs-10"></i>
                                     </div>
                                 </div>
                                 <div id="faq-2" class="collapse show" data-bs-parent="#accordion-faq_list">
                                     <p class="accordion-content">
-                                        Yes, I collaborate with clients worldwide using online meetings, project management tools, and shared
-                                        design
-                                        platforms to ensure smooth communication.
+                                        Unreal Engine 5 and Unity 2D/3D for games, Meta Quest 2 for VR, and C#, C/C++ and Unreal Blueprints for programming, plus HTML, CSS and JavaScript for the web. For design I use Adobe Photoshop, Canva and Adobe Premiere Pro, along with Visual Studio, Tally and Microsoft Office.
                                     </p>
                                 </div>
                             </div>
@@ -916,16 +903,14 @@
                                 <div class="accordion-action text-body-1 letter-space--1 fw-medium collapsed" data-bs-target="#faq-3" role="button"
                                     data-bs-toggle="collapse" aria-controls="faq-3" aria-expanded="false">
                                     <span class="accordion-order">03</span>
-                                    <p class="accordion-text">Can you help with both design and development?</p>
+                                    <p class="accordion-text">Where did you study?</p>
                                     <div class="ic-wrap d-flex">
                                         <i class="icon icon-arrow-caret-down fs-10"></i>
                                     </div>
                                 </div>
                                 <div id="faq-3" class="collapse" data-bs-parent="#accordion-faq_list">
                                     <p class="accordion-content">
-                                        Absolutely. I handle branding, UI/UX design, and no-code or coded development to deliver a complete
-                                        end-to-end
-                                        solution.
+                                        I completed a Bachelor of Computer Applications in Game Development (2021 – May 2024) from Tilak Maharashtra Vidyapeeth, taught at Seamedu School of Pro-Expressionism, Pune, with a CGPA of 8.35.
                                     </p>
                                 </div>
                             </div>
@@ -933,16 +918,14 @@
                                 <div class="accordion-action text-body-1 letter-space--1 fw-medium collapsed" data-bs-target="#faq-4" role="button"
                                     data-bs-toggle="collapse" aria-controls="faq-4" aria-expanded="false">
                                     <span class="accordion-order">04</span>
-                                    <p class="accordion-text">What’s your payment process?</p>
+                                    <p class="accordion-text">Can I see more of your work?</p>
                                     <div class="ic-wrap d-flex">
                                         <i class="icon icon-arrow-caret-down fs-10"></i>
                                     </div>
                                 </div>
                                 <div id="faq-4" class="collapse" data-bs-parent="#accordion-faq_list">
                                     <p class="accordion-content">
-                                        I typically require a 50% deposit to begin work, with the remaining balance due upon project
-                                        completion and
-                                        approval.
+                                        Yes. Open the projects in the My Works section to watch gameplay and VR videos and browse my graphics. Some of my internship work at Nepal ERP Solutions is covered by a non-disclosure agreement, so it isn't shown here.
                                     </p>
                                 </div>
                             </div>
@@ -950,16 +933,14 @@
                                 <div class="accordion-action text-body-1 letter-space--1 fw-medium collapsed" data-bs-target="#faq-5" role="button"
                                     data-bs-toggle="collapse" aria-controls="faq-5" aria-expanded="false">
                                     <span class="accordion-order">05</span>
-                                    <p class="accordion-text">Do you provide ongoing support after launch?</p>
+                                    <p class="accordion-text">How can I get in touch?</p>
                                     <div class="ic-wrap d-flex">
                                         <i class="icon icon-arrow-caret-down fs-10"></i>
                                     </div>
                                 </div>
                                 <div id="faq-5" class="collapse" data-bs-parent="#accordion-faq_list">
                                     <p class="accordion-content">
-                                        Yes. I offer maintenance, updates, and performance monitoring packages to keep your website or product
-                                        running
-                                        smoothly long-term.
+                                        Use the contact form below or email me at adeshhwadewale@gmail.com. I usually reply within a few days.
                                     </p>
                                 </div>
                             </div>
@@ -981,10 +962,8 @@
                             <div class="col-left">
                                 <a href="index.html" class="logo-custom">
                                     <div class="logo-site-sv">
-                                        <svg width="34" height="41" viewBox="0 0 34 41" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <path
-                                                d="M9.21094 0.400391C15.9908 0.392629 21.8983 0.597548 27.1426 5.65918C35.1922 13.4293 35.2468 26.7035 27.5312 34.7549C22.0053 40.1145 16.6295 40.3989 9.48535 40.4004L0.75 40.3945L0.751953 0.407227L9.21094 0.400391ZM21.5244 6.83496C16.6613 3.86011 10.4273 4.54391 4.91113 4.55664L17.2607 22.3262C19.5017 25.5466 21.7744 28.9254 24.0615 32.0889C24.847 31.468 25.7087 30.3488 26.2646 29.5088C28.7144 25.5207 29.444 20.7119 28.2871 16.1777C27.305 12.2252 25.0035 8.9637 21.5244 6.83496Z"
-                                                fill="#07C42C" />
+                                        <svg width="33" height="40" viewBox="0 0 33 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path fill-rule="evenodd" d="M12 0H21L33 40H21.6L16.5 25.5L11.4 40H0L12 0ZM15 4.2H18L26.9 35.8H21.6Z" fill="#07C42C" />
                                         </svg>
                                     </div>
                                     <span class="line-vertical left"></span>
@@ -1006,35 +985,35 @@
             <div class="container">
                 <div class="row">
                     <div class="col-lg-8 mx-auto">
-                        <form class="form-cta">
+                        <form class="form-cta" id="contact-form" novalidate>
                             <div class="form-content">
                                 <div class="tf-grid-layout sm-col-2">
                                     <fieldset class="tf-field">
-                                        <input class="tf-input" type="text" placeholder required>
+                                        <input class="tf-input" type="text" name="name" autocomplete="name" placeholder required>
                                         <label class="tf-lable">Name <span class="text-primary">*</span></label>
                                     </fieldset>
                                     <fieldset class="tf-field">
-                                        <input class="tf-input" type="email" placeholder required>
+                                        <input class="tf-input" type="email" name="email" autocomplete="email" placeholder required>
                                         <label class="tf-lable">Email <span class="text-primary">*</span></label>
                                     </fieldset>
                                 </div>
                                 <div class="tf-grid-layout sm-col-2">
                                     <div class="nc-wrap">
                                         <p class="select-label fs-14 text-white-64 d-sm-none">Select an option <span class="text-primary">*</span></p>
-                                        <div class="nice-select">
+                                        <div class="nice-select" data-name="interest" tabindex="0">
                                             <span class="current letter-space--1">You are interested in</span>
                                             <ul class="list">
                                                 <li class="option disabled">
                                                     -- Select an option --
                                                 </li>
                                                 <li class="option">
-                                                    Web Development
+                                                    Game Development
                                                 </li>
                                                 <li class="option">
-                                                    UI/UX Design
+                                                    VR Development
                                                 </li>
                                                 <li class="option">
-                                                    Digital Marketing
+                                                    Graphic Design
                                                 </li>
                                             </ul>
                                         </div>
@@ -1042,27 +1021,27 @@
                                     <div class="nc-wrap">
                                         <p class="select-label fs-14 text-white-64 d-sm-none">Select your budget <span class="text-primary">*</span>
                                         </p>
-                                        <div class="nice-select">
-                                            <span class="current letter-space--1">Budget in USD</span>
+                                        <div class="nice-select" data-name="budget" tabindex="0">
+                                            <span class="current letter-space--1">Budget in INR</span>
                                             <ul class="list">
                                                 <li class="option disabled">
                                                     -- Select your budget --
                                                 </li>
                                                 <li class="option">
-                                                    $0 – $100
+                                                    ₹0 – ₹10,000
                                                 </li>
                                                 <li class="option">
-                                                    $100 – $500
+                                                    ₹10,000 – ₹50,000
                                                 </li>
                                                 <li class="option">
-                                                    $500 – $1,000
+                                                    ₹50,000 – ₹1,00,000
                                                 </li>
                                             </ul>
                                         </div>
                                     </div>
                                 </div>
                                 <fieldset class="tf-field">
-                                    <input class="tf-input" type="text" placeholder required>
+                                    <input class="tf-input" type="text" name="message" placeholder>
                                     <label class="tf-lable">Project details</label>
                                 </fieldset>
                             </div>
@@ -1070,8 +1049,9 @@
                                 <button type="submit" class="tf-btn">
                                     <span class="text-caption">SUBMIT MESSAGE</span>
                                 </button>
+                                <p class="form-status text-body-1" role="status" aria-live="polite"></p>
                                 <p class="text-body-1">
-                                    say hello - <a href="#" class="text-primary">adeshhwadewale@gmail.com</a>
+                                    say hello - <a href="mailto:adeshhwadewale@gmail.com" class="text-primary">adeshhwadewale@gmail.com</a>
                                 </p>
                             </div>
                         </form>
@@ -1091,7 +1071,7 @@
                         <div class="col-md-4">
                             <p class="title text-has-dot text-caption fw-medium mb-md-0">
                                 <span class="br-dot"></span>
-                                WORKING GLOBALLY
+                                GAME &amp; VR DEVELOPER
                             </p>
                         </div>
                         <div class="col-6 col-sm-2 col-md-1">
@@ -1107,6 +1087,7 @@
                                 <li><a href="#contactScroll" class="link letter-space--2 h5">Contact</a></li>
                             </ul>
                         </div>
+                        <!-- Socials hidden until profile links are ready
                         <div class="col-6 col-sm-2 col-md-1">
                             <p class="footer-heading text-caption fw-medium text-white-64">
                                 SOCIALS
@@ -1114,11 +1095,11 @@
                         </div>
                         <div class="col-6 col-sm-4 col-md-3">
                             <ul class="footer-menu-list mb-0">
-                                <li><a href="#" class="link letter-space--2 h5">Twitter (X)</a></li>
-                                <li><a href="#" class="link letter-space--2 h5">Dribbble</a></li>
-                                <li><a href="#" class="link letter-space--2 h5">LinkedIn</a></li>
+                                <li><span class="letter-space--2 h5">LinkedIn</span></li>
+                                <li><span class="letter-space--2 h5">Instagram</span></li>
                             </ul>
                         </div>
+                        -->
                     </div>
                 </div>
             </div>
@@ -1243,22 +1224,20 @@
                         <div class="left">
                             <a href="mailto:adeshhwadewale@gmail.com" class="link text-caption">EMAIL ADESH</a>
                             <p class="text-caption">
-                                CUP <span class="clock"></span>
+                                IST <span class="clock"></span>
                             </p>
                         </div>
                         <div class="right">
-                            <a href="#" class="tf-link-icon text-caption link">
-                                <i class="icon icon-arrow-top-right"></i>
-                                TWITTER (X)
-                            </a>
-                            <a href="#" class="tf-link-icon text-caption link">
-                                <i class="icon icon-arrow-top-right"></i>
-                                DRIBBBLE
-                            </a>
-                            <a href="#" class="tf-link-icon text-caption link">
+                            <!-- Socials hidden until profile links are ready
+                            <span class="tf-link-icon text-caption">
                                 <i class="icon icon-arrow-top-right"></i>
                                 LINKEDIN
-                            </a>
+                            </span>
+                            <span class="tf-link-icon text-caption">
+                                <i class="icon icon-arrow-top-right"></i>
+                                INSTAGRAM
+                            </span>
+                            -->
                         </div>
                     </div>
                 </div>
@@ -1266,6 +1245,74 @@
         </div>
     </div>
     <!-- /Mobile Menu -->
+    <!-- VR Showcases video popup -->
+    <div class="wv-modal" id="wv-modal" role="dialog" aria-modal="true" aria-labelledby="wv-title" aria-hidden="true">
+        <div class="wv-backdrop"></div>
+        <div class="wv-dialog">
+            <div class="wv-head">
+                <div>
+                    <h3 id="wv-title">VR Showcases</h3>
+                    <p>Unreal Engine · Meta Quest 2 · Vagabond Studios</p>
+                    <p class="wv-desc">As part-time founder and VR developer of Vagabond Studios, my Udyam-registered enterprise (January 2024 – present), I develop VR prototypes and interactive mechanics in Unreal Engine for Meta Quest 2, and create immersive architectural showcases for clients.</p>
+                </div>
+                <button type="button" class="wv-close" aria-label="Close videos">&times;</button>
+            </div>
+            <div class="wv-player">
+                <video controls playsinline preload="none"></video>
+            </div>
+            <ul class="wv-list">
+                <li><button type="button" class="wv-item" data-src="assets/images/video/vr/human-anatomy.mp4" data-poster="assets/images/video/vr/human-anatomy-poster.jpg"><img src="assets/images/video/vr/human-anatomy-poster.jpg" alt="" loading="lazy"><span>Human Anatomy<small>VR medical training</small></span></button></li>
+                <li><button type="button" class="wv-item" data-src="assets/images/video/vr/kanpur-nmr.mp4" data-poster="assets/images/video/vr/kanpur-nmr-poster.jpg"><img src="assets/images/video/vr/kanpur-nmr-poster.jpg" alt="" loading="lazy"><span>Kanpur University NMR<small>VR lab walkthrough</small></span></button></li>
+                <li><button type="button" class="wv-item" data-src="assets/images/video/vr/iim-shillong-kalam.mp4" data-poster="assets/images/video/vr/iim-shillong-kalam-poster.jpg"><img src="assets/images/video/vr/iim-shillong-kalam-poster.jpg" alt="" loading="lazy"><span>IIM Shillong: Dr. Kalam's Last Speech<small>VR architectural showcase</small></span></button></li>
+            </ul>
+        </div>
+    </div>
+    <!-- /VR Showcases video popup -->
+    <!-- Ad Campaigns graphics gallery -->
+    <div class="wv-modal wg-modal" id="wg-modal" role="dialog" aria-modal="true" aria-labelledby="wg-title" aria-hidden="true">
+        <div class="wv-backdrop"></div>
+        <div class="wv-dialog">
+            <div class="wv-head">
+                <div>
+                    <h3 id="wg-title">Ad Campaigns</h3>
+                    <p>Freelance graphic design · Shruti Infosys, Birgunj, Nepal · July 2024 – July 2025</p>
+                    <p class="wv-desc">Graphic advertisements and promotional visuals for the company’s advertising campaigns, including product ads and festival greetings.</p>
+                </div>
+                <button type="button" class="wv-close" aria-label="Close gallery">&times;</button>
+            </div>
+            <div class="wg-stage">
+                <img src="" alt="">
+                <button type="button" class="wg-nav wg-prev" aria-label="Previous graphic">&#8249;</button>
+                <button type="button" class="wg-nav wg-next" aria-label="Next graphic">&#8250;</button>
+                <span class="wg-count"></span>
+            </div>
+            <ul class="wv-list">
+                <li><button type="button" class="wv-item" data-src="assets/images/graphics/hp-aio.jpg" data-alt="HP AIO DD2003L: product ad for Shruti Infosys"><img src="assets/images/graphics/hp-aio-thumb.jpg" alt="" loading="lazy"><span>HP AIO DD2003L<small>Product ad</small></span></button></li>
+                <li><button type="button" class="wv-item" data-src="assets/images/graphics/asus-vivobook.jpg" data-alt="ASUS Vivobook 14: product ad for Shruti Infosys"><img src="assets/images/graphics/asus-vivobook-thumb.jpg" alt="" loading="lazy"><span>ASUS Vivobook 14<small>Product ad</small></span></button></li>
+                <li><button type="button" class="wv-item" data-src="assets/images/graphics/diwali.jpg" data-alt="Happy Diwali: festival greeting for Shruti Infosys"><img src="assets/images/graphics/diwali-thumb.jpg" alt="" loading="lazy"><span>Happy Diwali<small>Festival greeting</small></span></button></li>
+                <li><button type="button" class="wv-item" data-src="assets/images/graphics/fulpati.jpg" data-alt="Fulpati greeting: festival greeting for Shruti Infosys"><img src="assets/images/graphics/fulpati-thumb.jpg" alt="" loading="lazy"><span>Fulpati greeting<small>Festival greeting</small></span></button></li>
+            </ul>
+        </div>
+    </div>
+    <!-- /Ad Campaigns graphics gallery -->
+    <!-- Graffiti Glide video popup -->
+    <div class="wv-modal single-video" id="gg-modal" role="dialog" aria-modal="true" aria-labelledby="gg-title" aria-hidden="true">
+        <div class="wv-backdrop"></div>
+        <div class="wv-dialog single">
+            <div class="wv-head">
+                <div>
+                    <h3 id="gg-title">Graffiti Glide</h3>
+                    <p>2D endless runner · Unity · C# · Solo final-year project, 2023 – 2024</p>
+                    <p class="wv-desc">Parkour-inspired movement with running, double jumping, sliding and ledge climbing, built with Unity 2D physics and animation. Includes dynamic platform generation, traps, coin collection and scoring, interactive platform colouring, a colour-customisation shop, and saved progress and settings.</p>
+                </div>
+                <button type="button" class="wv-close" aria-label="Close video">&times;</button>
+            </div>
+            <div class="wv-player">
+                <video controls playsinline preload="none" poster="assets/images/video/graffiti-glide-poster.jpg" data-src="assets/images/video/graffiti-glide.mp4"></video>
+            </div>
+        </div>
+    </div>
+    <!-- /Graffiti Glide video popup -->
     <!-- Javascript -->
     <script src="assets/js/jquery.min.js"></script>
 
@@ -1285,6 +1332,9 @@
     <script src="assets/js/gsapAnimation.js"></script>
 
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/work-videos.js"></script>
+    <script src="assets/js/contact-form.js"></script>
+    <script src="assets/js/services-arrows.js"></script>
 </body>
 
 </html>

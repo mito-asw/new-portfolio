@@ -7416,3 +7416,13 @@ button.animate-btn::after,
 }
 
 /*# sourceMappingURL=styles.css.map */
+
+/* Adesh "A" logo mark: replaces the template's "D" icon-font glyph everywhere */
+.icon-davies-logo:before {
+  content: "" !important;
+  display: inline-block;
+  width: 0.825em;
+  height: 1em;
+  background: url("../images/logo/logo.svg") no-repeat center / contain;
+  vertical-align: top;
+}
