@@ -29,3 +29,5 @@
   .edu-card { padding: 22px; }
   .edu-facts li { font-size: 26px; }
 }
+.edu-next { margin-bottom: 24px; border-color: rgba(255,255,255,.28); }
+.edu-next .edu-text { max-width: 860px; }
