@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="assets/css/slick.css">
     <link rel="stylesheet" href="assets/css/slick.theme.css">
     <link rel="stylesheet" type="text/css" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/work-videos.css">
 
     <style>
         /* Keep animation targets intact while removing service backdrop artwork. */
@@ -239,7 +240,11 @@
                                     </div>
                                     <div>
                                         <div class="image">
-                                            <img src="assets/images/section/work-2.jpg" alt="Image">
+                                            <img src="assets/images/section/work-vr.jpg" alt="VR anatomy showcase built in Unreal Engine">
+                                            <button type="button" class="work-video-btn js-open-videos" aria-haspopup="dialog" aria-controls="wv-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                WATCH VIDEOS
+                                            </button>
                                         </div>
                                     </div>
                                     <div>
@@ -255,7 +260,11 @@
                                     </div>
                                     <div>
                                         <div class="image">
-                                            <img src="assets/images/section/work-2.jpg" alt="Image">
+                                            <img src="assets/images/section/work-vr.jpg" alt="VR anatomy showcase built in Unreal Engine">
+                                            <button type="button" class="work-video-btn js-open-videos" aria-haspopup="dialog" aria-controls="wv-modal">
+                                                <span class="play" aria-hidden="true"></span>
+                                                WATCH VIDEOS
+                                            </button>
                                         </div>
                                     </div>
                                     <div>
@@ -1170,6 +1179,28 @@
         </div>
     </div>
     <!-- /Mobile Menu -->
+    <!-- VR Showcases video popup -->
+    <div class="wv-modal" id="wv-modal" role="dialog" aria-modal="true" aria-labelledby="wv-title" aria-hidden="true">
+        <div class="wv-backdrop"></div>
+        <div class="wv-dialog">
+            <div class="wv-head">
+                <div>
+                    <h3 id="wv-title">VR Showcases</h3>
+                    <p>Unreal Engine · Meta Quest 2 · Vagabond Studios</p>
+                </div>
+                <button type="button" class="wv-close" aria-label="Close videos">&times;</button>
+            </div>
+            <div class="wv-player">
+                <video controls playsinline preload="none"></video>
+            </div>
+            <ul class="wv-list">
+                <li><button type="button" class="wv-item" data-src="assets/images/video/vr/human-anatomy.mp4" data-poster="assets/images/video/vr/human-anatomy-poster.jpg"><img src="assets/images/video/vr/human-anatomy-poster.jpg" alt="" loading="lazy"><span>Human Anatomy<small>VR medical training</small></span></button></li>
+                <li><button type="button" class="wv-item" data-src="assets/images/video/vr/kanpur-nmr.mp4" data-poster="assets/images/video/vr/kanpur-nmr-poster.jpg"><img src="assets/images/video/vr/kanpur-nmr-poster.jpg" alt="" loading="lazy"><span>Kanpur University NMR<small>VR lab walkthrough</small></span></button></li>
+                <li><button type="button" class="wv-item" data-src="assets/images/video/vr/iim-shillong-kalam.mp4" data-poster="assets/images/video/vr/iim-shillong-kalam-poster.jpg"><img src="assets/images/video/vr/iim-shillong-kalam-poster.jpg" alt="" loading="lazy"><span>IIM Shillong: Dr. Kalam's Last Speech<small>VR architectural showcase</small></span></button></li>
+            </ul>
+        </div>
+    </div>
+    <!-- /VR Showcases video popup -->
     <!-- Javascript -->
     <script src="assets/js/jquery.min.js"></script>
 
@@ -1189,6 +1220,7 @@
     <script src="assets/js/gsapAnimation.js"></script>
 
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/work-videos.js"></script>
 </body>
 
 </html>
