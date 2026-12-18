@@ -78,3 +78,26 @@ body.wv-lock { overflow: hidden; }
 
 /* Single-video popup (Graffiti Glide) */
 .wv-dialog.single { grid-template-columns: minmax(0, 1fr); width: min(1000px, 100%); }
+
+/* P2P Network slide deck viewer (reuses .wv-* and .wg-* styles) */
+.wd-modal .wv-dialog { width: min(1240px, 100%); grid-template-columns: minmax(0, 1fr) 220px; }
+.wd-main { display: grid; gap: 12px; min-width: 0; align-content: start; }
+.wd-modal .wg-stage { aspect-ratio: 16 / 9; }
+.wd-modal .wg-stage img { width: 100%; height: 100%; max-height: none; object-fit: contain; background: #F7F6F2; }
+.wd-strip { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 8px; scrollbar-width: thin; }
+.wd-thumb { flex: none; padding: 0; border: 2px solid transparent; border-radius: 6px; background: none; cursor: pointer; opacity: .6; transition: opacity .2s, border-color .2s; }
+.wd-thumb img { display: block; width: 96px; height: 54px; object-fit: cover; border-radius: 4px; }
+.wd-thumb:hover, .wd-thumb:focus-visible { opacity: 1; outline: none; border-color: rgba(255,255,255,.4); }
+.wd-thumb[aria-current="true"] { opacity: 1; border-color: var(--primary, #07C42C); }
+.wd-modal .wd-sections .wv-item { grid-template-columns: minmax(0, 1fr); padding: 10px 12px; }
+.wd-actions { margin-top: 12px !important; }
+.wd-actions a { display: inline-block; padding: 8px 16px; border: 1px solid rgba(255,255,255,.3); border-radius: 999px; color: #fff; font-size: 13px; letter-spacing: .02em; text-decoration: none; }
+.wd-actions a:hover, .wd-actions a:focus-visible { border-color: var(--primary, #07C42C); color: var(--primary, #07C42C); outline: none; }
+@media (max-width: 767px) {
+  .wd-modal .wv-dialog { grid-template-columns: minmax(0, 1fr); }
+  .wd-modal .wd-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wd-modal .wd-sections .wv-item small { display: block; }
+  .wd-modal .wv-desc { display: none; }
+  .wd-thumb img { width: 72px; height: 40px; }
+}
+.wd-modal .wg-stage { width: min(100%, calc(58vh * 16 / 9)); justify-self: center; }

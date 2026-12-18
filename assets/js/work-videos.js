@@ -147,3 +147,75 @@
     if (m) close(m);
   });
 })();
+
+/* Selected Works: P2P Network slide deck viewer */
+(function () {
+  var modal = document.getElementById("wd-modal");
+  if (!modal) return;
+  var img = modal.querySelector(".wg-stage img");
+  var count = modal.querySelector(".wg-count");
+  var strip = modal.querySelector(".wd-strip");
+  var thumbs = Array.prototype.slice.call(modal.querySelectorAll(".wd-thumb"));
+  var secs = Array.prototype.slice.call(modal.querySelectorAll(".wd-sec"));
+  var starts = secs.map(function (b) { return parseInt(b.dataset.slide, 10); });
+  var idx = 0, lastFocus = null;
+
+  function show(i) {
+    idx = (i + thumbs.length) % thumbs.length;
+    var b = thumbs[idx];
+    img.src = b.dataset.src;
+    img.alt = b.dataset.alt || "";
+    count.textContent = (idx + 1) + " / " + thumbs.length;
+    thumbs.forEach(function (x, j) { x.setAttribute("aria-current", j === idx ? "true" : "false"); });
+    var cur = 0;
+    starts.forEach(function (s, j) { if (idx >= s) cur = j; });
+    secs.forEach(function (x, j) { x.setAttribute("aria-current", j === cur ? "true" : "false"); });
+    var left = b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2;
+    strip.scrollTo({ left: left, behavior: "smooth" });
+    if (thumbs[idx + 1]) { var pre = new Image(); pre.src = thumbs[idx + 1].dataset.src; }
+  }
+  function pauseSlider(pause) {
+    if (window.jQuery && jQuery.fn.slick) {
+      try { jQuery(".slick-for").slick(pause ? "slickPause" : "slickPlay"); } catch (e) {}
+    }
+  }
+  function open() {
+    lastFocus = document.activeElement;
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("wv-lock");
+    pauseSlider(true);
+    show(0);
+    modal.querySelector(".wv-close").focus();
+  }
+  function close() {
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("wv-lock");
+    pauseSlider(false);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.addEventListener("click", function (e) {
+    if (e.target.closest(".js-open-deck")) { e.preventDefault(); e.stopPropagation(); open(); }
+  }, true);
+  modal.querySelector(".wv-close").addEventListener("click", close);
+  modal.querySelector(".wv-backdrop").addEventListener("click", close);
+  modal.querySelector(".wg-prev").addEventListener("click", function () { show(idx - 1); });
+  modal.querySelector(".wg-next").addEventListener("click", function () { show(idx + 1); });
+  thumbs.forEach(function (b, j) { b.addEventListener("click", function () { show(j); }); });
+  secs.forEach(function (b) { b.addEventListener("click", function () { show(parseInt(b.dataset.slide, 10)); }); });
+  var sx = null;
+  img.addEventListener("touchstart", function (e) { sx = e.touches[0].clientX; }, { passive: true });
+  img.addEventListener("touchend", function (e) {
+    if (sx === null) return;
+    var dx = e.changedTouches[0].clientX - sx; sx = null;
+    if (Math.abs(dx) > 40) show(idx + (dx < 0 ? 1 : -1));
+  });
+  document.addEventListener("keydown", function (e) {
+    if (!modal.classList.contains("open")) return;
+    if (e.key === "Escape") close();
+    else if (e.key === "ArrowLeft") show(idx - 1);
+    else if (e.key === "ArrowRight") show(idx + 1);
+  });
+})();
